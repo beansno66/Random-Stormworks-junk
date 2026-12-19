@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save_data flags="116" mouse_sensitivity="0.1" volume_master="1" volume_sounds="1" volume_environment="1" volume_music="1" volume_voice="0.48" data_version="5" resume_save_name="autosave" tutorial_completed="true" video_tutorials="true" issue_id="TRqdjVaHm89DcMpOk1eeVm7BT5chqAI1ugIb8GPW1E8oogODqqjjdoStw2nZmbFr" editor_autosave_slot_vehicle="6" editor_autosave_slot_microprocessor="1">
+	<editor_preferences show_centre_of_mass="true" show_rotation_ui="false" camera_mode="1" show_measurements="false" render_editor_errors="false">
+		<hotbar_slots size="10">
+			<slot value="01_block"/>
+			<slot value="04_invpyramid"/>
+			<slot value="02_wedge"/>
+			<slot value="03_pyramid"/>
+			<slot/>
+			<slot/>
+			<slot value="gate_function_small"/>
+			<slot/>
+			<slot value="data/microprocessors/AMin.xml"/>
+			<slot value="searchlight"/>
+		</hotbar_slots>
+		<microprocessor_hotbar_slots size="10">
+			<slot/>
+			<slot value="7"/>
+			<slot value="9"/>
+			<slot value="14"/>
+			<slot value="32"/>
+			<slot value="17"/>
+			<slot value="16"/>
+			<slot value="19"/>
+			<slot value="41"/>
+			<slot value="57"/>
+		</microprocessor_hotbar_slots>
+		<custom_colors>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+			<c>
+				<value r="62" g="61" b="59"/>
+			</c>
+		</custom_colors>
+		<vehicle_groups/>
+	</editor_preferences>
+	<keybindings>
+		<action_axis_ui_navigate_x/>
+		<action_axis_ui_navigate_y/>
+		<action_ui_select/>
+		<action_ui_back/>
+		<action_ui_context/>
+		<action_ui_tab_left/>
+		<action_ui_tab_right/>
+		<action_axis_move_x/>
+		<action_axis_move_y/>
+		<action_axis_view_x/>
+		<action_axis_view_y/>
+		<action_up/>
+		<action_down/>
+		<action_left/>
+		<action_right/>
+		<action_crouch/>
+		<action_jump/>
+		<action_sprint/>
+		<action_walk/>
+		<action_interact_left/>
+		<action_interact_right/>
+		<action_equipment_use/>
+		<action_equipment_secondary/>
+		<action_equipment_drop/>
+		<action_equipment_cycle_next/>
+		<action_equipment_cycle_prev/>
+		<action_use_seat/>
+		<action_return_to_workbench/>
+		<action_axis_1/>
+		<action_axis_2/>
+		<action_axis_3/>
+		<action_axis_4/>
+		<action_axis_5/>
+		<action_axis_6/>
+		<action_axis_7/>
+		<action_axis_8/>
+		<action_throttle_up/>
+		<action_throttle_down/>
+		<action_pedal_left/>
+		<action_pedal_right/>
+		<action_trim/>
+		<action_hide_seat_ui/>
+		<action_pad_look_left/>
+		<action_pad_look_right/>
+		<action_pad_look_down/>
+		<action_pad_look_up/>
+		<action_free_view/>
+		<action_trigger/>
+		<action_hotkey_1/>
+		<action_hotkey_2/>
+		<action_hotkey_3/>
+		<action_hotkey_4/>
+		<action_hotkey_5/>
+		<action_hotkey_6/>
+		<action_hotkey_7/>
+		<action_hotkey_8/>
+		<action_hotkey_9/>
+		<action_hotkey_10/>
+		<action_hotkey_11/>
+		<action_hotkey_12/>
+		<action_hotkey_13/>
+		<action_hotkey_14/>
+		<action_hotkey_15/>
+		<action_hotkey_16/>
+		<action_hotkey_17/>
+		<action_hotkey_18/>
+		<action_hotkey_19/>
+		<action_hotkey_20/>
+		<action_hotkey_21/>
+		<action_hotkey_22/>
+		<action_hotkey_23/>
+		<action_hotkey_24/>
+		<action_hotkey_25/>
+		<action_hotkey_26/>
+		<action_hotkey_27/>
+		<action_hotkey_28/>
+		<action_hotkey_29/>
+		<action_hotkey_30/>
+		<action_hotkey_31/>
+		<action_hotkey_32/>
+		<action_hotkey_33/>
+		<action_hotkey_34/>
+		<action_hotkey_35/>
+		<action_hotkey_36/>
+		<action_hotkey_37/>
+		<action_hotkey_38/>
+		<action_hotkey_39/>
+		<action_hotkey_40/>
+		<action_hotkey_41/>
+		<action_hotkey_42/>
+		<action_hotkey_43/>
+		<action_hotkey_44/>
+		<action_hotkey_45/>
+		<action_hotkey_46/>
+		<action_hotkey_47/>
+		<action_hotkey_48/>
+		<action_camera_mode/>
+		<action_zoom/>
+		<action_photo_crane_up/>
+		<action_photo_crane_down/>
+		<action_photo_slow/>
+		<action_photo_fast/>
+		<action_photo_very_fast/>
+		<action_photo_pause/>
+		<action_photo_hide/>
+		<action_photo_reset/>
+		<action_player_list/>
+		<action_emote_wheel/>
+		<action_quick_chat/>
+		<action_voice_chat/>
+		<action_pause/>
+		<action_map/>
+		<action_creative_menu/>
+		<action_photo_mode/>
+		<action_labels_detailed/>
+		<action_noclip/>
+		<action_editor_camera_forward/>
+		<action_editor_camera_back/>
+		<action_editor_camera_left/>
+		<action_editor_camera_right/>
+		<action_editor_camera_up/>
+		<action_editor_camera_down/>
+		<action_editor_camera_zoom_in/>
+		<action_editor_camera_zoom_out/>
+		<action_editor_camera_set_origin/>
+		<action_editor_rotate_x/>
+		<action_editor_rotate_y/>
+		<action_editor_rotate_z/>
+		<action_editor_flip_x/>
+		<action_editor_flip_y/>
+		<action_editor_flip_z/>
+		<action_editor_show_rotation_ui/>
+		<action_editor_toggle_eraser/>
+		<action_editor_show_hide_vehicle/>
+		<action_editor_spawn_vehicle/>
+	</keybindings>
+	<default_appearance is_male="true" hair_mesh="1" upper_mesh="1" glasses_mesh="1" clothing_mesh="120" chest_style="3" is_generated="true">
+		<color_skin r="247" g="187" b="148"/>
+		<color_chest r="194" g="195" b="199"/>
+		<color_shoulders r="194" g="195" b="199"/>
+		<color_arms r="247" g="187" b="148"/>
+		<color_belt r="194" g="195" b="199"/>
+		<color_legs_upper/>
+		<color_legs_lower r="247" g="187" b="148"/>
+		<color_feet r="247" g="187" b="148"/>
+		<color_mesh_hat r="69" g="69" b="69"/>
+		<color_mesh_hair r="254" g="219" b="151"/>
+		<color_glasses r="69" g="69" b="69"/>
+		<color_mesh_mask r="69" g="69" b="69"/>
+		<color_mesh_clothing r="69" g="69" b="69"/>
+	</default_appearance>
+</save_data>
+
