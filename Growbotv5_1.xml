@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><vehicle data_version="3" bodies_id="4"><authors/><bodies><body unique_id="2"><components><c><o r="1,0,0,0,1,0,0,0,1" sc="6"><vp x="1" z="1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" sc="6"><vp x="1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" sc="6"><vp x="1" z="-2"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" sc="6"><vp x="-1" z="-2"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" sc="6"><vp x="-1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" sc="6"><vp x="-1" z="1"/></o></c><c d="multibody_compact_pivot_robotic_a"><o r="0,1,0,-1,0,0,0,0,1" sc="5" gear_ratio="2" input_velocity="2.5"><vp x="-1" z="-1"/><logic_slots><slot/><slot/><slot/><slot/></logic_slots></o></c><c><o r="1,0,0,0,1,0,0,0,1" sc="6"><vp x="-1" z="-3"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" sc="6"><vp x="1" z="-3"/></o></c><c d="multibody_compact_pivot_robotic_a" t="4"><o r="0,1,0,1,0,0,0,0,-1" sc="5" gear_ratio="2" input_velocity="2.5"><vp x="1" z="-1"/><logic_slots><slot/><slot/><slot/><slot/></logic_slots></o></c><c d="sign_na"><o r="-1,0,0,0,0,1,0,1,0" sc="6" custom_name="Turn on Infinite electric!" gc="x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x"><vp z="1"/><logic_slots><slot/></logic_slots></o></c><c d="microprocessor"><o r="0,0,1,0,-1,0,1,0,0" sc="14"><microprocessor_definition name="Brain" description="No description set." width="3" length="1" id_counter="14" id_counter_node="2" sym0="8208" sym1="8208" sym2="8208" sym3="8208" sym4="65528" sym5="12336" sym6="14448" sym7="11728" sym8="5904" sym9="5616" sym10="6192" sym11="16380" sym12="4112" sym13="4112" sym14="4112" sym15="4112"><nodes><n id="1" component_id="13"><node label="Leg1" type="1" description="Leg1"/></n><n id="2" component_id="14"><node label="Leg2" type="1" description="Leg2"><position x="2"/></node></n></nodes><group><data type="12335187"><inputs/><outputs/></data><components><c type="56"><object id="9" script="-- Global variables to manage the timer and the current random value
+local timer = 0
+local current_val = 0.0
+
+function onTick()
+    -- Increment timer every tick (60 ticks = 1 second)
+    timer = timer + 1
+
+    -- Change the random number every 30 ticks (half a second)
+    if timer &gt;= 10 then
+        timer = 0
+        -- math.random() gives 0.0 to 1.0
+        -- Multiplying by 2 makes it 0.0 to 2.0, subtracting 1 shifts it to -1.0 to 1.0
+        current_val = (math.random() * 2.0) - 1.0
+    end
+
+    -- Send the decimal value out to number channel 1
+    output.setNumber(1, current_val)
+end"><pos x="-8" y="-0.75"/></object></c><c type="56"><object id="10" script="-- Global variables to manage the timer and the current random value
+local timer = 0
+local current_val = 0.0
+
+function onTick()
+    -- Increment timer every tick (60 ticks = 1 second)
+    timer = timer + 1
+
+    -- Change the random number every 30 ticks (half a second)
+    if timer &gt;= 10 then
+        timer = 0
+        -- math.random() gives 0.0 to 1.0
+        -- Multiplying by 2 makes it 0.0 to 2.0, subtracting 1 shifts it to -1.0 to 1.0
+        current_val = (math.random() * 2.0) - 1.0
+    end
+
+    -- Send the decimal value out to number channel 1
+    output.setNumber(1, current_val)
+end"><pos x="-8"/></object></c><c type="31"><object id="11"><pos x="-6.75" y="0.25"/><in1 component_id="10"/></object></c><c type="31"><object id="12"><pos x="-6.75" y="-0.5"/><in1 component_id="9"/></object></c></components><components_bridge><c type="3"><object id="13"><pos x="-5.5" y="-0.5"/><in1 component_id="12"/></object></c><c type="3"><object id="14"><pos x="-5.5" y="0.25"/><in1 component_id="11"/></object></c></components_bridge><groups/></group></microprocessor_definition><vp z="-2"/><logic_slots><slot/><slot/></logic_slots></o></c><c><o r="1,0,0,0,1,0,0,0,1" sc="6"><vp z="-3"/></o></c></components></body><body unique_id="3"><components><c d="multibody_compact_pivot_b"><o r="0,1,0,-1,0,0,0,0,1" sc="6" gear_ratio="2" input_velocity="1"><vp x="-2" z="-1"/><logic_slots><slot/><slot/><slot/><slot/></logic_slots></o></c><c><o r="1,0,0,0,1,0,0,0,1" sc="6"><vp x="-2" y="-1" z="-1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" sc="6"><vp x="-2" y="-2" z="-1"/></o></c></components></body><body unique_id="4"><components><c d="multibody_compact_pivot_b" t="4"><o r="0,1,0,1,0,0,0,0,-1" sc="6" gear_ratio="2" input_velocity="1"><vp x="2" z="-1"/><logic_slots><slot/><slot/><slot/><slot/></logic_slots></o></c><c><o r="1,0,0,0,1,0,0,0,1" sc="6"><vp x="2" y="-1" z="-1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" sc="6"><vp x="2" y="-2" z="-1"/></o></c></components></body></bodies><logic_node_links><logic_node_link type="1"><voxel_pos_0 z="-2"/><voxel_pos_1 x="1" z="-1"/></logic_node_link><logic_node_link type="1"><voxel_pos_1 x="-1" z="-1"/></logic_node_link></logic_node_links></vehicle>
